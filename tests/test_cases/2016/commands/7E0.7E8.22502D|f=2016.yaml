@@ -1,0 +1,9 @@
+# Synthetic decoder checks for the 2016 3.0 TDI.
+command_id: 7E0.7E8.22502D|f=2016
+test_cases:
+- expected_values:
+    Q5_TDI_DPF_SURF_T: -460.0
+  response: '7E80562502D0000'
+- expected_values:
+    Q5_TDI_DPF_SURF_T: 668.6
+  response: '7E80562502D2730'
