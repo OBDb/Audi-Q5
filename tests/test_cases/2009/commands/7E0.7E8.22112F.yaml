@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22112F
+test_cases:
+- expected_values:
+    Q5_SEG_AD_MMV_ER_3: 0
+  response: 7E80562112F0000
+- expected_values:
+    Q5_SEG_AD_MMV_ER_3: -0.01597
+  response: 7E80562112FFFBD
+- expected_values:
+    Q5_SEG_AD_MMV_ER_3: -0.00072
+  response: 7E80562112FFFFD
+- expected_values:
+    Q5_SEG_AD_MMV_ER_3: -0.00024
+  response: 7E80562112FFFFF

@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22114F|din=03
+test_cases:
+- expected_values:
+    Q5_MIS_1_7E0: 1053
+  response: 7E80562114F041D
+- expected_values:
+    Q5_MIS_1_7E0: 1056
+  response: 7E80562114F0420
+- expected_values:
+    Q5_MIS_1_7E0: 1077
+  response: 7E80562114F0435
+- expected_values:
+    Q5_MIS_1_7E0: 1084
+  response: 7E80562114F043C

@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2210F9
+test_cases:
+- expected_values:
+    Q5_PQ35_DPF_OUT_T: 165.5
+  response: 7E8056210F91122
+- expected_values:
+    Q5_PQ35_DPF_OUT_T: 172.7
+  response: 7E8056210F9116A
+- expected_values:
+    Q5_PQ35_DPF_OUT_T: 206.6
+  response: 7E8056210F912BD
+- expected_values:
+    Q5_PQ35_DPF_OUT_T: 237.3
+  response: 7E8056210F913F0

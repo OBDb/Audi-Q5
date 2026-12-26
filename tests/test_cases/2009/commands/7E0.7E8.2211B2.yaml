@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2211B2
+test_cases:
+- expected_values:
+    Q5_EXH_GAS_T_SENS_3_7E0: 158.4
+  response: 7E8056211B210DB
+- expected_values:
+    Q5_EXH_GAS_T_SENS_3_7E0: 189.4
+  response: 7E8056211B21211
+- expected_values:
+    Q5_EXH_GAS_T_SENS_3_7E0: 204.1
+  response: 7E8056211B212A4
+- expected_values:
+    Q5_EXH_GAS_T_SENS_3_7E0: 206.6
+  response: 7E8056211B212BD

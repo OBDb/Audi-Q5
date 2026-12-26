@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22105D
+test_cases:
+- expected_values:
+    Q5_BRAKE_PEDAL_POS: 0.53711
+  response: 7E80562105D002C
+- expected_values:
+    Q5_BRAKE_PEDAL_POS: 1.11084
+  response: 7E80562105D005B
+- expected_values:
+    Q5_BRAKE_PEDAL_POS: 3.54003
+  response: 7E80562105D0122
+- expected_values:
+    Q5_BRAKE_PEDAL_POS: 3.62548
+  response: 7E80562105D0129

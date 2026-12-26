@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221047
+test_cases:
+- expected_values:
+    Q5_PQ35_ENG_TRQ: 47.1
+  response: 7E80562104701D7
+- expected_values:
+    Q5_PQ35_ENG_TRQ: 52.5
+  response: 7E805621047020D
+- expected_values:
+    Q5_PQ35_ENG_TRQ: 67.6
+  response: 7E80562104702A4
+- expected_values:
+    Q5_PQ35_ENG_TRQ: 70.6
+  response: 7E80562104702C2

@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2211CD
+test_cases:
+- expected_values:
+    Q5_TCO_1_SYS: 11
+  response: 7E8056211CD33A3
+- expected_values:
+    Q5_TCO_1_SYS: 13
+  response: 7E8056211CD35C9
+- expected_values:
+    Q5_TCO_1_SYS: 14
+  response: 7E8056211CD3666

@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22133B
+test_cases:
+- expected_values:
+    Q5_PQ35_CAMS_SPD: 495.9
+  response: 7E80562133B0675
+- expected_values:
+    Q5_PQ35_CAMS_SPD: 498.9
+  response: 7E80562133B067F
+- expected_values:
+    Q5_PQ35_CAMS_SPD: 501
+  response: 7E80562133B0686
+- expected_values:
+    Q5_PQ35_CAMS_SPD: 532.8
+  response: 7E80562133B06F0

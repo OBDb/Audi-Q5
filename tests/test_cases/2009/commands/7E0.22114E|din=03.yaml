@@ -1,0 +1,11 @@
+command_id: 7E0.22114E|din=03
+test_cases:
+- expected_values:
+    Q5_PQ35_SOOT_MASS_MEAS: 9.33
+  response: 7E80562114E03A5
+- expected_values:
+    Q5_PQ35_SOOT_MASS_MEAS: 9.43
+  response: 7E80562114E03AF
+- expected_values:
+    Q5_PQ35_SOOT_MASS_MEAS: 9.85
+  response: 7E80562114E03D9

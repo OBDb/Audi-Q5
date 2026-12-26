@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22115A
+test_cases:
+- expected_values:
+    Q5_PARTICLE_FLT_FUEL: 8.54
+  response: 7E80562115A0356
+- expected_values:
+    Q5_PARTICLE_FLT_FUEL: 8.59
+  response: 7E80562115A035B
+- expected_values:
+    Q5_PARTICLE_FLT_FUEL: 8.98
+  response: 7E80562115A0382
+- expected_values:
+    Q5_PARTICLE_FLT_FUEL: 9.04
+  response: 7E80562115A0388

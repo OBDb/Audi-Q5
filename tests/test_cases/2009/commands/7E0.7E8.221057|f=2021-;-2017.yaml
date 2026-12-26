@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221057|f=2021-;-2017
+test_cases:
+- expected_values:
+    Q5_PQ35_CHG_P: 1.037
+  response: 7E805621057040D
+- expected_values:
+    Q5_PQ35_CHG_P: 1.038
+  response: 7E805621057040E
+- expected_values:
+    Q5_PQ35_CHG_P: 1.041
+  response: '7E8056210570411'
+- expected_values:
+    Q5_PQ35_CHG_P: 1.067
+  response: 7E805621057042B

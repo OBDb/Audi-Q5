@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2210F5
+test_cases:
+- expected_values:
+    Q5_MIS_4: 4338
+  response: 7E8056210F510F2
+- expected_values:
+    Q5_MIS_4: 4625
+  response: 7E8056210F51211
+- expected_values:
+    Q5_MIS_4: 4746
+  response: 7E8056210F5128A
+- expected_values:
+    Q5_MIS_4: 4797
+  response: 7E8056210F512BD

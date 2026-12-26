@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22F40C
+test_cases:
+- expected_values:
+    Q5_RPM: 830
+  response: 7E80562F40C0CF8
+- expected_values:
+    Q5_RPM: 830.5
+  response: 7E80562F40C0CFA
+- expected_values:
+    Q5_RPM: 899
+  response: 7E80562F40C0E0C
+- expected_values:
+    Q5_RPM: 1164
+  response: 7E80562F40C1230

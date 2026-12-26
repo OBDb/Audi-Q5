@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2211DC
+test_cases:
+- expected_values:
+    Q5_MAP_RAW: 4776.5625
+  response: 7E8056211DCEED4
+- expected_values:
+    Q5_MAP_RAW: 4799.14062
+  response: 7E8056211DCEFF5
+- expected_values:
+    Q5_MAP_RAW: 4987.1875
+  response: 7E8056211DCF95C
+- expected_values:
+    Q5_MAP_RAW: 5013.35938
+  response: 7E8056211DCFAAB
