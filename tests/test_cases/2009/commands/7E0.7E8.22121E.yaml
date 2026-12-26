@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22121E
+test_cases:
+- expected_values:
+    Q5_SPEC_VALUE_RAIL_P: 199200
+  response: 7E80562121E07C8
+- expected_values:
+    Q5_SPEC_VALUE_RAIL_P: 200700
+  response: 7E80562121E07D7
+- expected_values:
+    Q5_SPEC_VALUE_RAIL_P: 207900
+  response: 7E80562121E081F
+- expected_values:
+    Q5_SPEC_VALUE_RAIL_P: 212500
+  response: 7E80562121E084D

@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221354
+test_cases:
+- expected_values:
+    Q5_PQ35_SOOT_IDX: 1
+  response: '7E8056213540001'
+- expected_values:
+    Q5_PQ35_SOOT_IDX: 3
+  response: '7E8056213540003'
+- expected_values:
+    Q5_PQ35_SOOT_IDX: 4
+  response: '7E8056213540004'

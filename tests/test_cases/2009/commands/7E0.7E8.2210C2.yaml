@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2210C2
+test_cases:
+- expected_values:
+    Q5_PQ35_EGR_DUTY: 21.53
+  response: 7E8056210C20869
+- expected_values:
+    Q5_PQ35_EGR_DUTY: 32.17
+  response: 7E8056210C20C91
+- expected_values:
+    Q5_PQ35_EGR_DUTY: 35.65
+  response: 7E8056210C20DED
+- expected_values:
+    Q5_PQ35_EGR_DUTY: 36.28
+  response: 7E8056210C20E2C

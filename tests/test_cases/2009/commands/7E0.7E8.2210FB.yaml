@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2210FB
+test_cases:
+- expected_values:
+    Q5_PQ35_EXH_GAS_T_1: 158.4
+  response: 7E8056210FB10DB
+- expected_values:
+    Q5_PQ35_EXH_GAS_T_1: 211.7
+  response: 7E8056210FB12F0
+- expected_values:
+    Q5_PQ35_EXH_GAS_T_1: 221.9
+  response: 7E8056210FB1356
+- expected_values:
+    Q5_PQ35_EXH_GAS_T_1: 237.3
+  response: 7E8056210FB13F0

@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2211CC
+test_cases:
+- expected_values:
+    Q5_BOOST_REGULATOR_FEEDBACK: 65.13
+  response: 7E8056211CC1971
+- expected_values:
+    Q5_BOOST_REGULATOR_FEEDBACK: 81.74
+  response: 7E8056211CC1FEE
+- expected_values:
+    Q5_BOOST_REGULATOR_FEEDBACK: 81.79
+  response: 7E8056211CC1FF3

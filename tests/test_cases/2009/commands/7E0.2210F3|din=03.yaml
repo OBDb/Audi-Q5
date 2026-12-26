@@ -1,0 +1,14 @@
+command_id: 7E0.2210F3|din=03
+test_cases:
+- expected_values:
+    Q5_OIL_LEVEL_LAST_VALID: -126.4375
+  response: 7E8056210F30009
+- expected_values:
+    Q5_OIL_LEVEL_LAST_VALID: -126.3125
+  response: 7E8056210F3000B
+- expected_values:
+    Q5_OIL_LEVEL_LAST_VALID: -126.25
+  response: 7E8056210F3000C
+- expected_values:
+    Q5_OIL_LEVEL_LAST_VALID: -125.6875
+  response: 7E8056210F30015

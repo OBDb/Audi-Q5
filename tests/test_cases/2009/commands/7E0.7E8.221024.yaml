@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221024
+test_cases:
+- expected_values:
+    Q5_ALTERNATOR_LOAD: 50
+  response: 7E805621024012B
+- expected_values:
+    Q5_ALTERNATOR_LOAD: 50
+  response: '7E8056210240141'
+- expected_values:
+    Q5_ALTERNATOR_LOAD: 50
+  response: 7E805621024014C
+- expected_values:
+    Q5_ALTERNATOR_LOAD: 100
+  response: '7E8056210240242'

@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2211EF
+test_cases:
+- expected_values:
+    Q5_P_BEFORE_THROTTLE: 168.55463
+  response: 7E8056211EF10DB
+- expected_values:
+    Q5_P_BEFORE_THROTTLE: 176.01556
+  response: 7E8056211EF119A
+- expected_values:
+    Q5_P_BEFORE_THROTTLE: 189.37493
+  response: 7E8056211EF12F0
+- expected_values:
+    Q5_P_BEFORE_THROTTLE: 193.3593
+  response: 7E8056211EF1356

@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221156|din=03
+test_cases:
+- expected_values:
+    Q5_PQ35_DIST_LAST_REGEN: 99.606
+  response: '7E80762115600018516'
+- expected_values:
+    Q5_PQ35_DIST_LAST_REGEN: 104.917
+  response: 7E807621156000199D5
+- expected_values:
+    Q5_PQ35_DIST_LAST_REGEN: 105.748
+  response: 7E80762115600019D14

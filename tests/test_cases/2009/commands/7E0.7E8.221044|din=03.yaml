@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221044|din=03
+test_cases:
+- expected_values:
+    Q5_DPF_SFC_T: 173.2
+  response: 7E805621044116F
+- expected_values:
+    Q5_DPF_SFC_T: 197
+  response: 7E805621044125D
+- expected_values:
+    Q5_DPF_SFC_T: 199.7
+  response: '7E8056210441278'
+- expected_values:
+    Q5_DPF_SFC_T: 223.1
+  response: '7E8056210441362'

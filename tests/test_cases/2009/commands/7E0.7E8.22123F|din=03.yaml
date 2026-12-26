@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22123F|din=03
+test_cases:
+- expected_values:
+    Q5_PQ35_OIL_DYN_AVG: 14.172
+  response: 7E80562123F0DD7
+- expected_values:
+    Q5_PQ35_OIL_DYN_AVG: 16.716
+  response: 7E80562123F1053
+- expected_values:
+    Q5_PQ35_OIL_DYN_AVG: 16.996
+  response: 7E80562123F1099

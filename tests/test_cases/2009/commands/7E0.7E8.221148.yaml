@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221148
+test_cases:
+- expected_values:
+    Q5_PQ35_FUEL_METER: 35.41
+  response: 7E8056211480DD5
+- expected_values:
+    Q5_PQ35_FUEL_METER: 36.29
+  response: 7E8056211480E2D
+- expected_values:
+    Q5_PQ35_FUEL_METER: 38.64
+  response: 7E8056211480F18
+- expected_values:
+    Q5_PQ35_FUEL_METER: 38.77
+  response: 7E8056211480F25
