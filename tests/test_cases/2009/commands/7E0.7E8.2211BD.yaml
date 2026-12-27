@@ -2,6 +2,9 @@ command_id: 7E0.7E8.2211BD
 test_cases:
 - expected_values:
     Q5_EOT_ECM: null
+  response: 7E8056211BD2148
+- expected_values:
+    Q5_EOT_ECM: null
   response: 7E8056211BD2448
 - expected_values:
     Q5_EOT_ECM: null
