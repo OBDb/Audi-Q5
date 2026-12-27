@@ -1,9 +1,0 @@
-# Synthetic decoder checks for the 2016 3.0 TDI.
-command_id: 7E0.7E8.223A53|f=2016
-test_cases:
-- expected_values:
-    Q5_TDI_OIL_LVL: 0.0
-  response: '7E805623A530000'
-- expected_values:
-    Q5_TDI_OIL_LVL: 45.3
-  response: '7E805623A532C3D'

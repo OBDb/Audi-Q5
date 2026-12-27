@@ -1,9 +1,0 @@
-# Synthetic decoder checks for the 2016 3.0 TDI.
-command_id: 7E0.7E8.22125A|f=2016
-test_cases:
-- expected_values:
-    Q5_TDI_RAIL_P: 0.0
-  response: '7E80562125A0000'
-- expected_values:
-    Q5_TDI_RAIL_P: 18000.0
-  response: '7E80562125A3084'

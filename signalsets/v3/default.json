@@ -469,10 +469,6 @@
   "signals": [
     {"id": "Q5_PQ35_ENG_TRQ", "path": "Engine", "fmt": { "len": 16, "max": 3276.7, "min": -3276.8, "div": 10, "sign": true, "unit": "newtonMeters" }, "name": "Engine torque"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1048"}, "freq": 30, "filter": { "years": [2016] },
-  "signals": [
-    {"id": "Q5_TDI_FUEL_VOL", "path": "Fuel", "fmt": { "len": 16, "max": 172.9155672823, "div": 379, "unit": "gallons" }, "name": "Fuel remaining", "description": "Experimental for the 2016 3.0 TDI."}
-  ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "104B"}, "freq": 0.25, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2014], "from": 2016 },
   "signals": [
     {"id": "Q5_PQ35_AC_COMP_TRQ", "path": "Climate", "fmt": { "len": 16, "max": 3276.7, "min": -3276.8, "div": 10, "sign": true, "unit": "newtonMeters" }, "name": "Air conditioning compressor torque"}
@@ -525,9 +521,9 @@
   "signals": [
     {"id": "Q5_PQ35_EGR_DUTY", "path": "Engine", "fmt": { "len": 16, "max": 100, "div": 100, "sign": true, "unit": "percent" }, "name": "Exhaust gas recirculation valve duty"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "10C4"}, "freq": 30, "filter": { "years": [2016] },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "10C4"}, "freq": 1, "filter": { "from": 2008, "to": 2017 },
   "signals": [
-    {"id": "Q5_TDI_EGR_PUMP", "path": "Engine", "fmt": { "len": 16, "max": 655.35, "div": 100, "nullmax": 100.01, "unit": "percent" }, "name": "EGR cooler pump duty cycle", "description": "Experimental for the 2016 3.0 TDI."}
+    {"id": "Q5_TDI_EGR_PUMP", "path": "Engine", "fmt": { "len": 16, "max": 655.35, "div": 100, "nullmax": 100.01, "unit": "percent" }, "name": "Exhaust gas recirculation cooler pump duty cycle"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10CA"}, "freq": 1, "dbgfilter": { "to": 2017, "years": [2019, 2020], "from": 2022 },
   "signals": [
@@ -901,9 +897,9 @@
   "signals": [
     {"id": "Q5_PQ35_OIL_DYN_AVG", "path": "Engine", "fmt": { "len": 16, "max": 262.14, "div": 250, "unit": "millimeters" }, "name": "Oil dynamic average measurement"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "125A"}, "freq": 30, "filter": { "years": [2016] },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "125A"}, "freq": 1, "filter": { "from": 2008, "to": 2017 },
   "signals": [
-    {"id": "Q5_TDI_RAIL_P", "path": "Fuel", "fmt": { "len": 16, "max": 94978.2608695652, "mul": 100, "div": 69, "unit": "psi" }, "name": "Fuel rail pressure", "description": "Experimental for the 2016 3.0 TDI."}
+    {"id": "Q5_TDI_RAIL_P", "path": "Fuel", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "bars" }, "name": "Fuel rail pressure"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "fcm1": true, "cmd": {"22": "1298"}, "freq": 5, "dbgfilter": { "to": 2017, "years": [2019, 2020], "from": 2022 },
   "signals": [
@@ -1357,21 +1353,17 @@
   "signals": [
     {"id": "Q5_MQB_FUEL_FILTER_WATER_LEVEL_SENSOR_1", "path": "Fuel", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Fuel filter: water level sensor 1"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1A8A"}, "freq": 30, "filter": { "years": [2016] },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1A8A"}, "freq": 5, "filter": { "from": 2008, "to": 2017 },
   "signals": [
-    {"id": "Q5_TDI_RAD_OUT_T", "path": "Engine", "fmt": { "len": 16, "max": 11336.3, "min": -460, "mul": 9, "div": 50, "add": -460, "unit": "fahrenheit" }, "name": "Radiator outlet coolant temperature", "description": "Experimental for the 2016 3.0 TDI."}
-  ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1AC0"}, "freq": 30, "filter": { "years": [2016] },
-  "signals": [
-    {"id": "Q5_TDI_CACT", "path": "Engine", "fmt": { "len": 16, "max": 11336.3, "min": -460, "mul": 9, "div": 50, "add": -460, "unit": "fahrenheit" }, "name": "Charge air cooler outlet temperature", "description": "Experimental for the 2016 3.0 TDI."}
+    {"id": "Q5_TDI_RAD_OUT_T", "path": "Engine", "fmt": { "len": 16, "max": 6280.4, "min": -273.1, "div": 10, "add": -273.1, "unit": "celsius" }, "name": "Radiator outlet coolant temperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1AD5"}, "freq": 1, "dbgfilter": { "to": 2014, "from": 2016 },
   "signals": [
     {"id": "Q5_MQB_DPF_INLET_LAMBDA_VALUE", "path": "Engine.DPF", "fmt": { "len": 16, "max": 32.767, "min": -32.768, "mul": 10, "div": 10000, "sign": true, "unit": "scalar" }, "name": "Diesel particulate filter inlet lambda value"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1AE0"}, "freq": 30, "filter": { "years": [2016] },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1AE0"}, "freq": 5, "filter": { "from": 2008, "to": 2017 },
   "signals": [
-    {"id": "Q5_TDI_EGR_OUT_T", "path": "Engine", "fmt": { "len": 16, "max": 11336.3, "min": -460, "mul": 9, "div": 50, "add": -460, "unit": "fahrenheit" }, "name": "EGR cooler outlet temperature", "description": "Experimental for the 2016 3.0 TDI."}
+    {"id": "Q5_TDI_EGR_OUT_T", "path": "Engine", "fmt": { "len": 16, "max": 6280.4, "min": -273.1, "div": 10, "add": -273.1, "unit": "celsius" }, "name": "Exhaust gas recirculation cooler outlet temperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2003"}, "freq": 1, "dbgfilter": { "to": 2017, "years": [2019, 2020], "from": 2022 },
   "signals": [
@@ -1698,33 +1690,33 @@
   "signals": [
     {"id": "Q5_ENG_TRQ_REQ_1", "path": "Drivetrain", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "newtonMeters" }, "name": "Driver torque requested #1"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "301A"}, "freq": 30, "filter": { "years": [2016] },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "301A"}, "freq": 1, "filter": { "from": 2008, "to": 2017 },
   "signals": [
-    {"id": "Q5_TDI_FAN_1", "path": "Engine", "fmt": { "len": 16, "max": 655.35, "div": 100, "nullmax": 100.01, "unit": "percent" }, "name": "Cooling fan 1 duty cycle", "description": "Experimental for the 2016 3.0 TDI."}
+    {"id": "Q5_TDI_FAN_1", "path": "Engine", "fmt": { "len": 16, "max": 655.35, "div": 100, "nullmax": 100.01, "unit": "percent" }, "name": "Cooling fan 1 duty cycle"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3056"}, "freq": 30, "filter": { "years": [2016] },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3056"}, "freq": 30, "filter": { "from": 2008, "to": 2017 },
   "signals": [
-    {"id": "Q5_TDI_REGEN_FUEL", "path": "Fuel", "fmt": { "len": 16, "max": 172.9155672823, "div": 379, "unit": "gallons" }, "name": "Fuel used since regeneration", "description": "Experimental for the 2016 3.0 TDI."}
+    {"id": "Q5_TDI_REGEN_FUEL", "path": "Fuel", "fmt": { "len": 16, "max": 655.35, "div": 100, "unit": "liters" }, "name": "Fuel used since regeneration"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "30DB"}, "freq": 30, "filter": { "years": [2016] },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "30DB"}, "freq": 5, "filter": { "from": 2008, "to": 2017 },
   "signals": [
-    {"id": "Q5_TDI_EOT_1", "path": "Engine", "fmt": { "len": 16, "max": 11336.3, "min": -460, "mul": 9, "div": 50, "add": -460, "unit": "fahrenheit" }, "name": "Engine oil temperature 1", "description": "Experimental for the 2016 3.0 TDI."}
+    {"id": "Q5_TDI_EOT_1", "path": "Engine", "fmt": { "len": 16, "max": 6280.4, "min": -273.1, "div": 10, "add": -273.1, "unit": "celsius" }, "name": "Engine oil temperature 1", "suggestedMetric": "engineOilTemperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "30E5"}, "freq": 30, "filter": { "years": [2016] },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "30E5"}, "freq": 5, "filter": { "from": 2008, "to": 2017 },
   "signals": [
-    {"id": "Q5_TDI_BLOCK_T", "path": "Engine", "fmt": { "len": 16, "max": 11336.3, "min": -460, "mul": 9, "div": 50, "add": -460, "unit": "fahrenheit" }, "name": "Engine block temperature", "description": "Experimental for the 2016 3.0 TDI."}
+    {"id": "Q5_TDI_BLOCK_T", "path": "Engine", "fmt": { "len": 16, "max": 6280.4, "min": -273.1, "div": 10, "add": -273.1, "unit": "celsius" }, "name": "Engine block temperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "32CD"}, "freq": 30, "filter": { "years": [2016] },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "32CD"}, "freq": 1, "filter": { "from": 2008, "to": 2017 },
   "signals": [
-    {"id": "Q5_TDI_DEF_PUMP", "path": "Emissions", "fmt": { "len": 16, "max": 655.35, "div": 100, "nullmax": 100.01, "unit": "percent" }, "name": "DEF pump duty cycle", "description": "Experimental for the 2016 3.0 TDI."}
+    {"id": "Q5_TDI_DEF_PUMP", "path": "Emissions", "fmt": { "len": 16, "max": 655.35, "div": 100, "nullmax": 100.01, "unit": "percent" }, "name": "Diesel exhaust fluid pump duty cycle"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "32EA"}, "freq": 30, "filter": { "years": [2016] },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "32EA"}, "freq": 1, "filter": { "from": 2008, "to": 2017 },
   "signals": [
-    {"id": "Q5_TDI_EGR_SOL", "path": "Engine", "fmt": { "len": 16, "max": 799.2073170732, "div": 82, "nullmax": 100.012195122, "unit": "percent" }, "name": "EGR solenoid command", "description": "Experimental for the 2016 3.0 TDI."}
+    {"id": "Q5_TDI_EGR_SOL", "path": "Engine", "fmt": { "len": 16, "max": 799.98779, "mul": 100, "div": 8192, "nullmax": 100.01, "unit": "percent" }, "name": "Exhaust gas recirculation solenoid command"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3803"}, "freq": 30, "filter": { "years": [2016] },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3803"}, "freq": 30, "filter": { "from": 2008, "to": 2017 },
   "signals": [
-    {"id": "Q5_TDI_DPF_RATE", "path": "Emissions", "fmt": { "len": 16, "max": 4.9647727273, "div": 13200, "unit": "scalar" }, "name": "DPF loading rate (g/mi)", "description": "Experimental for the 2016 3.0 TDI."}
+    {"id": "Q5_TDI_DPF_RATE", "path": "Emissions", "fmt": { "len": 16, "max": 4.964772, "div": 13200, "unit": "scalar" }, "name": "Particulate filter loading rate, grams per mile"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "3804"}, "freq": 0.25, "dbgfilter": { "to": 2017, "years": [2019, 2020], "from": 2022 },
   "signals": [
@@ -1778,13 +1770,13 @@
   "signals": [
     {"id": "Q5_MIXTURE_VARIATION_1", "path": "Trips", "fmt": { "len": 16, "max": 100, "div": 100, "unit": "percent" }, "name": "Mixture variation in adapted part load range 1"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3A53"}, "freq": 30, "filter": { "years": [2016] },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3A53"}, "freq": 30, "filter": { "from": 2008, "to": 2017 },
   "signals": [
-    {"id": "Q5_TDI_OIL_LVL", "path": "Engine", "fmt": { "len": 16, "max": 262.14, "div": 250, "unit": "millimeters" }, "name": "Engine oil level", "description": "Experimental for the 2016 3.0 TDI."}
+    {"id": "Q5_TDI_OIL_LVL", "path": "Engine", "fmt": { "len": 16, "max": 262.14, "div": 250, "unit": "millimeters" }, "name": "Engine oil level"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3A59"}, "freq": 30, "filter": { "years": [2016] },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3A59"}, "freq": 5, "filter": { "from": 2008, "to": 2017 },
   "signals": [
-    {"id": "Q5_TDI_EOT_2", "path": "Engine", "fmt": { "len": 16, "max": 11336.3, "min": -460, "mul": 9, "div": 50, "add": -460, "unit": "fahrenheit" }, "name": "Engine oil temperature 2", "description": "Experimental for the 2016 3.0 TDI."}
+    {"id": "Q5_TDI_EOT_2", "path": "Engine", "fmt": { "len": 16, "max": 6280.4, "min": -273.1, "div": 10, "add": -273.1, "unit": "celsius" }, "name": "Engine oil temperature 2", "suggestedMetric": "engineOilTemperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "3D74"}, "freq": 1, "dbgfilter": { "to": 2017, "years": [2019, 2020], "from": 2022 },
   "signals": [
@@ -2054,13 +2046,13 @@
   "signals": [
     {"id": "Q5_KNOCK_SENSORS_AVG_V_1_2", "path": "Battery", "fmt": { "len": 16, "max": 65.535, "div": 1000, "unit": "volts" }, "name": "Knock sensors average voltage bank 1, variant 2"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "5025"}, "freq": 30, "filter": { "years": [2016] },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "5025"}, "freq": 5, "filter": { "from": 2008, "to": 2017 },
   "signals": [
-    {"id": "Q5_TDI_DPF_EGT", "path": "Emissions", "fmt": { "len": 16, "max": 11336.3, "min": -460, "mul": 9, "div": 50, "add": -460, "unit": "fahrenheit" }, "name": "DPF exhaust gas temperature", "description": "Experimental for the 2016 3.0 TDI."}
+    {"id": "Q5_TDI_DPF_EGT", "path": "Emissions", "fmt": { "len": 16, "max": 6280.4, "min": -273.1, "div": 10, "add": -273.1, "unit": "celsius" }, "name": "Particulate filter exhaust gas temperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "502D"}, "freq": 30, "filter": { "years": [2016] },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "502D"}, "freq": 5, "filter": { "from": 2008, "to": 2017 },
   "signals": [
-    {"id": "Q5_TDI_DPF_SURF_T", "path": "Emissions", "fmt": { "len": 16, "max": 6912.6875, "min": -460, "mul": 9, "div": 80, "add": -460, "unit": "fahrenheit" }, "name": "DPF surface temperature", "description": "Experimental for the 2016 3.0 TDI."}
+    {"id": "Q5_TDI_DPF_SURF_T", "path": "Emissions", "fmt": { "len": 16, "max": 3822, "min": -273, "div": 16, "add": -273.15, "unit": "celsius" }, "name": "Particulate filter surface temperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "5149"}, "freq": 1, "dbgfilter": { "to": 2020, "from": 2022 },
   "signals": [
@@ -2841,21 +2833,21 @@
   "signals": [
     {"id": "Q5_INPUT_SHFT_SPD_2", "path": "Movement", "fmt": { "len": 16, "max": 7000, "min": -32769, "add": -1, "sign": true, "unit": "rpm" }, "name": "Input shaft speed 2"}
   ]},
-{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "A002"}, "freq": 5, "filter": { "years": [2016] },
+{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "A002"}, "freq": 0.25, "filter": { "from": 2008, "to": 2017 },
   "signals": [
-    {"id": "Q5_TDI_INPUT_RPM", "path": "Transmission", "fmt": { "len": 16, "max": 16383.75, "div": 4, "unit": "rpm" }, "name": "Transmission input speed", "description": "Experimental for the 2016 3.0 TDI."}
+    {"id": "Q5_TDI_INPUT_RPM", "path": "Transmission", "fmt": { "len": 16, "max": 16383.75, "div": 4, "unit": "rpm" }, "name": "Transmission input speed"}
   ]},
-{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "A008"}, "freq": 30, "filter": { "years": [2016] },
+{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "A008"}, "freq": 5, "filter": { "from": 2008, "to": 2017 },
   "signals": [
-    {"id": "Q5_TDI_ATF_T", "path": "Transmission", "fmt": { "len": 8, "max": 419, "min": -40, "mul": 9, "div": 5, "add": -40, "unit": "fahrenheit" }, "name": "Transmission oil temperature", "description": "Experimental for the 2016 3.0 TDI."}
+    {"id": "Q5_TDI_ATF_T", "path": "Transmission", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission oil temperature", "suggestedMetric": "transmissionFluidTemperature"}
   ]},
-{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "A022"}, "freq": 5, "filter": { "years": [2016] },
+{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "A022"}, "freq": 0.25, "filter": { "from": 2008, "to": 2017 },
   "signals": [
-    {"id": "Q5_TDI_OUTPUT_RPM", "path": "Transmission", "fmt": { "len": 16, "max": 16383.75, "div": 4, "unit": "rpm" }, "name": "Transmission output speed", "description": "Experimental for the 2016 3.0 TDI."}
+    {"id": "Q5_TDI_OUTPUT_RPM", "path": "Transmission", "fmt": { "len": 16, "max": 16383.75, "div": 4, "unit": "rpm" }, "name": "Transmission output speed"}
   ]},
-{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "A06A"}, "freq": 5, "filter": { "years": [2016] },
+{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "A06A"}, "freq": 0.25, "filter": { "from": 2008, "to": 2017 },
   "signals": [
-    {"id": "Q5_TDI_GEAR_CODE", "path": "Transmission", "fmt": { "len": 8, "max": 253, "min": -2, "add": -2, "unit": "scalar" }, "name": "Current gear code", "description": "Experimental for the 2016 3.0 TDI."}
+    {"id": "Q5_TDI_GEAR_CODE", "path": "Transmission", "fmt": { "len": 8, "max": 253, "min": -2, "add": -2, "unit": "scalar" }, "name": "Current gear code"}
   ]},
 { "hdr": "7E1", "rax": "7E9", "cmd": {"22": "F40D"}, "freq": 0.25, "dbgfilter": { "to": 2015, "years": [2017, 2019, 2020], "from": 2022 },
   "signals": [
