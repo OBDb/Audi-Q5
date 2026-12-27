@@ -11,4 +11,7 @@ test_cases:
   response: 7E8056211BD24B7
 - expected_values:
     Q5_EOT_ECM: null
+  response: 7E8056211BD24C0
+- expected_values:
+    Q5_EOT_ECM: null
   response: 7E8056211BD251C
